@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri — SMK Negeri 1 Merauke</title>
+  <meta name="description" content="Galeri foto kegiatan SMK Negeri 1 Merauke.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{primary:'#0A1628','primary-light':'#1A1A2E',accent:'#2563EB',emerald:'#10B981',gold:'#F59E0B'},fontFamily:{display:['Playfair Display','serif'],body:['Plus Jakarta Sans','sans-serif'],mono:['JetBrains Mono','monospace']}}}}</script>
+  <link rel="stylesheet" href="assets/css/main.css"><link rel="stylesheet" href="assets/css/animations.css"><link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+  <div id="navbar-placeholder"></div>
+  <header class="page-header">
+    <div class="container">
+      <nav class="breadcrumb"><a href="index.html">Beranda</a><span class="separator">/</span><span class="current">Galeri</span></nav>
+      <h1>Galeri Kegiatan</h1>
+      <p>Dokumentasi kegiatan akademik, ekstrakurikuler, dan acara sekolah</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="filter-tabs gallery-filter animate-on-scroll" style="margin-bottom:2rem;">
+        <button class="filter-tab active" data-filter="all">Semua</button>
+        <button class="filter-tab" data-filter="akademik">Akademik</button>
+        <button class="filter-tab" data-filter="ekskul">Ekstrakurikuler</button>
+        <button class="filter-tab" data-filter="magang">Praktik Kerja</button>
+        <button class="filter-tab" data-filter="acara">Acara</button>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item animate-on-scroll" data-category="acara"><img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600&h=600&fit=crop" alt="Upacara Bendera" loading="lazy"><div class="gallery-overlay"><h4>Upacara Hari Pendidikan</h4><span>2024</span></div></div>
+        <div class="gallery-item animate-on-scroll" data-category="akademik"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=400&h=400&fit=crop" alt="Kegiatan Belajar" loading="lazy"><div class="gallery-overlay"><h4>Praktikum di Laboratorium</h4><span>2024</span></div></div>
+        <div class="gallery-item animate-on-scroll" data-category="ekskul"><img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=400&h=400&fit=crop" alt="Ekstrakurikuler" loading="lazy"><div class="gallery-overlay"><h4>Latihan Pramuka</h4><span>2024</span></div></div>
+        <div class="gallery-item animate-on-scroll" data-category="akademik"><img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=400&h=400&fit=crop" alt="Kelas" loading="lazy"><div class="gallery-overlay"><h4>Ujian Kompetensi Kejuruan</h4><span>2024</span></div></div>
+        <div class="gallery-item animate-on-scroll" data-category="magang"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=400&h=400&fit=crop" alt="PKL" loading="lazy"><div class="gallery-overlay"><h4>Praktik Kerja Lapangan</h4><span>2023</span></div></div>
+        <div class="gallery-item animate-on-scroll" data-category="acara"><img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=400&h=400&fit=crop" alt="Wisuda" loading="lazy"><div class="gallery-overlay"><h4>Wisuda Kelulusan</h4><span>2024</span></div></div>
+        <div class="gallery-item animate-on-scroll" data-category="ekskul"><img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=400&h=400&fit=crop" alt="Olahraga" loading="lazy"><div class="gallery-overlay"><h4>Turnamen Basket</h4><span>2024</span></div></div>
+        <div class="gallery-item animate-on-scroll" data-category="acara"><img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=400&h=400&fit=crop" alt="Seminar" loading="lazy"><div class="gallery-overlay"><h4>Seminar Karir</h4><span>2023</span></div></div>
+        <div class="gallery-item animate-on-scroll" data-category="magang"><img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=400&h=400&fit=crop" alt="PKL" loading="lazy"><div class="gallery-overlay"><h4>Kunjungan Industri</h4><span>2023</span></div></div>
+        <div class="gallery-item animate-on-scroll" data-category="akademik"><img src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=400&h=400&fit=crop" alt="Lab Komputer" loading="lazy"><div class="gallery-overlay"><h4>Lab Komputer TKJ</h4><span>2024</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" aria-label="Tutup">✕</button>
+    <button class="lightbox-prev" aria-label="Sebelumnya">‹</button>
+    <img src="" alt="">
+    <button class="lightbox-next" aria-label="Selanjutnya">›</button>
+  </div>
+
+  <div id="footer-placeholder"></div>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/shared.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/gallery.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri — Admin SMKN 1 Merauke</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/main.css"><link rel="stylesheet" href="../assets/css/components.css"><link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar" id="admin-sidebar"></aside>
+    <div class="sidebar-overlay"></div>
+    <main class="admin-main">
+      <header class="admin-topbar" id="admin-topbar"></header>
+      <div class="admin-content">
+        <div class="admin-card">
+          <div class="admin-card-header"><h3>Galeri Foto</h3><button class="btn btn-primary btn-sm" onclick="AdminApp.openModal('modal-gallery')">+ Upload Foto</button></div>
+          <div class="admin-card-body">
+            <div id="gallery-admin-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1rem;"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <div id="admin-modals"></div>
+  <script src="../assets/js/admin/data.js"></script><script src="../assets/js/admin/admin-shared.js"></script><script src="../assets/js/admin/admin.js"></script>
+  <script>
+    AdminApp.init('gallery');
+    AdminApp.renderGalleryGrid('gallery-admin-grid', AdminData.gallery);
+  </script>
+</body>
+</html>

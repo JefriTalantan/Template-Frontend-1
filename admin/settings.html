@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengaturan — Admin SMKN 1 Merauke</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/main.css"><link rel="stylesheet" href="../assets/css/components.css"><link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar" id="admin-sidebar"></aside>
+    <div class="sidebar-overlay"></div>
+    <main class="admin-main">
+      <header class="admin-topbar" id="admin-topbar"></header>
+      <div class="admin-content">
+
+        <div class="settings-card" style="margin-bottom:1.5rem;">
+          <div class="admin-card-header"><h3>Pengaturan Profil Sekolah</h3></div>
+          <div class="admin-card-body">
+            <form>
+              <div class="form-group"><label class="form-label">Nama Sekolah</label><input class="form-input" value="SMK Negeri 1 Merauke"></div>
+              <div class="form-group"><label class="form-label">Alamat</label><input class="form-input" value="Jl. Raya Mandala, Merauke, Papua Selatan 99616"></div>
+              <div class="settings-form-row">
+                <div class="form-group"><label class="form-label">Telepon</label><input class="form-input" value="(0971) 321282"></div>
+                <div class="form-group"><label class="form-label">Email</label><input class="form-input" value="info@smkn1merauke.sch.id"></div>
+              </div>
+              <div class="settings-form-row">
+                <div class="form-group"><label class="form-label">Kepala Sekolah</label><input class="form-input" value="Drs. Yohanes Maturbongs, M.Pd"></div>
+                <div class="form-group"><label class="form-label">Tahun Berdiri</label><input class="form-input" value="1986"></div>
+              </div>
+              <div class="form-group"><label class="form-label">Deskripsi Sekolah</label><textarea class="form-input form-textarea" rows="3">SMK Negeri 1 Merauke merupakan sekolah menengah kejuruan negeri unggulan yang berlokasi di Kabupaten Merauke, Provinsi Papua Selatan.</textarea></div>
+              <button type="button" class="btn btn-primary btn-md" onclick="AdminApp.toast('success','Berhasil','Profil sekolah disimpan (demo)')">💾 Simpan Perubahan</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="settings-card" style="margin-bottom:1.5rem;">
+          <div class="admin-card-header"><h3>Pengaturan Akun</h3></div>
+          <div class="admin-card-body">
+            <form>
+              <div class="settings-form-row">
+                <div class="form-group"><label class="form-label">Nama Admin</label><input class="form-input" value="Administrator"></div>
+                <div class="form-group"><label class="form-label">Email</label><input class="form-input" value="admin@smkn1merauke.sch.id"></div>
+              </div>
+              <div class="settings-form-row">
+                <div class="form-group"><label class="form-label">Password Lama</label><input class="form-input" type="password" placeholder="••••••••"></div>
+                <div class="form-group"><label class="form-label">Password Baru</label><input class="form-input" type="password" placeholder="••••••••"></div>
+              </div>
+              <button type="button" class="btn btn-primary btn-md" onclick="AdminApp.toast('success','Berhasil','Akun diperbarui (demo)')">💾 Perbarui Akun</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="settings-card">
+          <div class="admin-card-header"><h3>Pengaturan Website</h3></div>
+          <div class="admin-card-body">
+            <form>
+              <div class="settings-form-row">
+                <div class="form-group"><label class="form-label">Judul Website</label><input class="form-input" value="SMK Negeri 1 Merauke"></div>
+                <div class="form-group"><label class="form-label">Tagline</label><input class="form-input" value="Sekolah Kejuruan Unggulan Papua Selatan"></div>
+              </div>
+              <div class="form-group"><label class="form-label">Upload Logo</label><input class="form-input" type="file" accept="image/*"></div>
+              <div class="form-group"><label class="form-label">Upload Foto Hero</label><input class="form-input" type="file" accept="image/*"></div>
+              <div class="settings-form-row">
+                <div class="form-group"><label class="form-label">Link Instagram</label><input class="form-input" placeholder="https://instagram.com/..."></div>
+                <div class="form-group"><label class="form-label">Link Facebook</label><input class="form-input" placeholder="https://facebook.com/..."></div>
+              </div>
+              <button type="button" class="btn btn-primary btn-md" onclick="AdminApp.toast('success','Berhasil','Pengaturan website disimpan (demo)')">💾 Simpan Pengaturan</button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+  <div id="admin-modals"></div>
+  <script src="../assets/js/admin/data.js"></script><script src="../assets/js/admin/admin-shared.js"></script><script src="../assets/js/admin/admin.js"></script>
+  <script>AdminApp.init('settings');</script>
+</body>
+</html>

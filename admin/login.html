@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Admin — SMK Negeri 1 Merauke</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body>
+  <div class="login-page">
+    <div class="login-card">
+      <div class="login-logo">
+        <img src="../assets/images/logo.png" alt="Logo SMKN 1 Merauke">
+        <h2>Admin Panel</h2>
+        <p>SMK Negeri 1 Merauke</p>
+      </div>
+
+      <form id="login-form" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="login-email">Email / Username</label>
+          <input class="form-input" type="email" id="login-email" placeholder="admin@smkn1merauke.sch.id" value="admin@smkn1merauke.sch.id" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="login-password">Password</label>
+          <div style="position:relative;">
+            <input class="form-input" type="password" id="login-password" placeholder="Masukkan password" value="admin123" required>
+            <button type="button" id="toggle-password" style="position:absolute;right:12px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;color:var(--neutral-400);font-size:1.1rem;" aria-label="Toggle password">👁️</button>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1.5rem;">
+          <label style="display:flex;align-items:center;gap:0.5rem;font-size:0.85rem;color:var(--neutral-600);cursor:pointer;">
+            <input type="checkbox" checked style="accent-color:var(--accent);"> Ingat saya
+          </label>
+          <a href="#" style="font-size:0.85rem;color:var(--accent);text-decoration:none;">Lupa password?</a>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Masuk ke Dashboard →</button>
+      </form>
+
+      <div class="login-notice">
+        🔒 <span>Halaman ini hanya untuk administrator sekolah</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('login-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const email = document.getElementById('login-email').value;
+      const pass = document.getElementById('login-password').value;
+      if (email && pass) {
+        sessionStorage.setItem('admin_logged_in', 'true');
+        sessionStorage.setItem('admin_name', 'Administrator');
+        window.location.href = 'dashboard.html';
+      }
+    });
+
+    document.getElementById('toggle-password').addEventListener('click', function() {
+      const inp = document.getElementById('login-password');
+      inp.type = inp.type === 'password' ? 'text' : 'password';
+      this.textContent = inp.type === 'password' ? '👁️' : '🙈';
+    });
+  </script>
+</body>
+</html>

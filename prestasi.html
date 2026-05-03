@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prestasi — SMK Negeri 1 Merauke</title>
+  <meta name="description" content="Daftar prestasi dan penghargaan SMK Negeri 1 Merauke.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{primary:'#0A1628','primary-light':'#1A1A2E',accent:'#2563EB',emerald:'#10B981',gold:'#F59E0B'},fontFamily:{display:['Playfair Display','serif'],body:['Plus Jakarta Sans','sans-serif'],mono:['JetBrains Mono','monospace']}}}}</script>
+  <link rel="stylesheet" href="assets/css/main.css"><link rel="stylesheet" href="assets/css/animations.css"><link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+  <div id="navbar-placeholder"></div>
+  <header class="page-header">
+    <div class="container">
+      <nav class="breadcrumb"><a href="index.html">Beranda</a><span class="separator">/</span><span class="current">Prestasi</span></nav>
+      <h1>Prestasi & Penghargaan</h1>
+      <p>Daftar pencapaian membanggakan siswa dan sekolah</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="achievement-highlight animate-on-scroll">
+        <div class="achievement-highlight-icon">🏆</div>
+        <div>
+          <span class="badge badge-gold" style="margin-bottom:0.5rem;">Prestasi Unggulan 2024</span>
+          <h3>Juara 1 LKS Akuntansi Tingkat Nasional</h3>
+          <p>Tim akuntansi SMK Negeri 1 Merauke berhasil meraih juara pertama dalam Lomba Kompetensi Siswa tingkat nasional, mengalahkan ratusan peserta dari seluruh Indonesia.</p>
+        </div>
+      </div>
+
+      <div class="filter-tabs animate-on-scroll" role="tablist" style="margin-bottom:2rem;">
+        <button class="filter-tab active" data-filter="all">Semua</button>
+        <button class="filter-tab" data-filter="nasional">Nasional</button>
+        <button class="filter-tab" data-filter="provinsi">Provinsi</button>
+        <button class="filter-tab" data-filter="kabupaten">Kabupaten</button>
+      </div>
+
+      <div class="programs-grid" id="achievement-grid">
+        <div class="achievement-card animate-on-scroll delay-100" data-category="nasional" style="min-width:auto;flex-shrink:initial;">
+          <div class="achievement-medal medal-gold">🥇</div><h4>Juara 1 LKS Akuntansi Nasional</h4>
+          <p style="font-size:0.85rem;color:var(--neutral-500);margin:0.5rem 0;">Peserta: Tim AKL SMKN 1 Merauke</p>
+          <div class="achievement-meta"><span class="badge badge-warning">Nasional</span><span>2024</span></div>
+        </div>
+        <div class="achievement-card animate-on-scroll delay-200" data-category="nasional" style="min-width:auto;">
+          <div class="achievement-medal medal-gold">🥇</div><h4>Juara 1 LKS Bisnis Daring Nasional</h4>
+          <p style="font-size:0.85rem;color:var(--neutral-500);margin:0.5rem 0;">Peserta: Tim BDP</p>
+          <div class="achievement-meta"><span class="badge badge-warning">Nasional</span><span>2024</span></div>
+        </div>
+        <div class="achievement-card animate-on-scroll delay-300" data-category="provinsi" style="min-width:auto;">
+          <div class="achievement-medal medal-gold">🥇</div><h4>Juara 1 Debat Bahasa Inggris Provinsi</h4>
+          <p style="font-size:0.85rem;color:var(--neutral-500);margin:0.5rem 0;">Peserta: Tim Debat</p>
+          <div class="achievement-meta"><span class="badge badge-info">Provinsi</span><span>2024</span></div>
+        </div>
+        <div class="achievement-card animate-on-scroll delay-100" data-category="nasional" style="min-width:auto;">
+          <div class="achievement-medal medal-silver">🥈</div><h4>Juara 2 Olimpiade Akuntansi Nasional</h4>
+          <p style="font-size:0.85rem;color:var(--neutral-500);margin:0.5rem 0;">Peserta: Aisyah Putri</p>
+          <div class="achievement-meta"><span class="badge badge-warning">Nasional</span><span>2023</span></div>
+        </div>
+        <div class="achievement-card animate-on-scroll delay-200" data-category="provinsi" style="min-width:auto;">
+          <div class="achievement-medal medal-gold">🥇</div><h4>Juara 1 Web Design IT Festival Papua</h4>
+          <p style="font-size:0.85rem;color:var(--neutral-500);margin:0.5rem 0;">Peserta: Tim TKJ</p>
+          <div class="achievement-meta"><span class="badge badge-info">Provinsi</span><span>2023</span></div>
+        </div>
+        <div class="achievement-card animate-on-scroll delay-300" data-category="nasional" style="min-width:auto;">
+          <div class="achievement-medal medal-bronze">🥉</div><h4>Juara 3 Cerdas Cermat Ekonomi</h4>
+          <p style="font-size:0.85rem;color:var(--neutral-500);margin:0.5rem 0;">Peserta: Tim Ekonomi</p>
+          <div class="achievement-meta"><span class="badge badge-warning">Nasional</span><span>2023</span></div>
+        </div>
+        <div class="achievement-card animate-on-scroll delay-100" data-category="kabupaten" style="min-width:auto;">
+          <div class="achievement-medal medal-gold">🥇</div><h4>Sekolah Adiwiyata Kabupaten</h4>
+          <p style="font-size:0.85rem;color:var(--neutral-500);margin:0.5rem 0;">Penghargaan Lingkungan Hidup</p>
+          <div class="achievement-meta"><span class="badge badge-success">Kabupaten</span><span>2023</span></div>
+        </div>
+        <div class="achievement-card animate-on-scroll delay-200" data-category="kabupaten" style="min-width:auto;">
+          <div class="achievement-medal medal-gold">🥇</div><h4>Juara Umum Pekan Olahraga Pelajar</h4>
+          <p style="font-size:0.85rem;color:var(--neutral-500);margin:0.5rem 0;">Tim Olahraga SMKN 1</p>
+          <div class="achievement-meta"><span class="badge badge-success">Kabupaten</span><span>2024</span></div>
+        </div>
+        <div class="achievement-card animate-on-scroll delay-300" data-category="provinsi" style="min-width:auto;">
+          <div class="achievement-medal medal-silver">🥈</div><h4>Juara 2 Kompetisi Robotika Provinsi</h4>
+          <p style="font-size:0.85rem;color:var(--neutral-500);margin:0.5rem 0;">Tim Robotika TKJ</p>
+          <div class="achievement-meta"><span class="badge badge-info">Provinsi</span><span>2024</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/shared.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script>
+    document.querySelectorAll('.filter-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        const f = tab.dataset.filter;
+        document.querySelectorAll('#achievement-grid .achievement-card').forEach(card => {
+          card.style.display = (f === 'all' || card.dataset.category === f) ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>

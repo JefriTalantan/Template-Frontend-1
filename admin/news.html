@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berita — Admin SMKN 1 Merauke</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/main.css"><link rel="stylesheet" href="../assets/css/components.css"><link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar" id="admin-sidebar"></aside>
+    <div class="sidebar-overlay"></div>
+    <main class="admin-main">
+      <header class="admin-topbar" id="admin-topbar"></header>
+      <div class="admin-content">
+        <div class="admin-card">
+          <div class="admin-card-header"><h3>Berita & Pengumuman</h3><button class="btn btn-primary btn-sm" onclick="AdminApp.openModal('modal-news')">+ Tulis Berita</button></div>
+          <div class="admin-card-body">
+            <div class="table-toolbar"><div class="table-search"><span class="search-icon">🔍</span><input type="text" placeholder="Cari berita..."></div></div>
+            <div class="admin-table-wrapper"><table class="admin-table" id="news-table"></table></div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <div id="admin-modals"></div>
+  <script src="../assets/js/admin/data.js"></script><script src="../assets/js/admin/admin-shared.js"></script><script src="../assets/js/admin/admin.js"></script>
+  <script>
+    AdminApp.init('news');
+    AdminApp.renderTable('news-table', AdminData.news, [
+      { key:'title', label:'Judul' },
+      { key:'category', label:'Kategori', render:v=>`<span class="badge badge-${v==='Pengumuman'?'warning':'info'}" style="font-size:0.7rem;">${v}</span>` },
+      { key:'date', label:'Tanggal' }, { key:'author', label:'Penulis' },
+      { key:'status', label:'Status', render:v=>`<span class="badge badge-${v==='Published'?'success':'warning'}" style="font-size:0.7rem;">${v}</span>` },
+    ], 'modal-news');
+  </script>
+</body>
+</html>

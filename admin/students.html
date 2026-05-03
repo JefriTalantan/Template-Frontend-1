@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Siswa — Admin SMKN 1 Merauke</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/main.css"><link rel="stylesheet" href="../assets/css/components.css"><link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar" id="admin-sidebar"></aside>
+    <div class="sidebar-overlay"></div>
+    <main class="admin-main">
+      <header class="admin-topbar" id="admin-topbar"></header>
+      <div class="admin-content">
+        <div class="admin-card">
+          <div class="admin-card-header"><h3>Data Siswa</h3><button class="btn btn-primary btn-sm" onclick="AdminApp.openModal('modal-student')">+ Tambah Siswa</button></div>
+          <div class="admin-card-body">
+            <div class="table-toolbar">
+              <div class="table-search"><span class="search-icon">🔍</span><input type="text" placeholder="Cari siswa..."></div>
+              <select class="form-input" style="padding:0.5rem 1rem;font-size:0.8rem;max-width:150px;background:var(--admin-input-bg);color:var(--admin-text);border-color:var(--admin-input-border);"><option>Semua Jurusan</option><option>AKL</option><option>OTKP</option><option>BDP</option><option>PKM</option><option>TKJ</option></select>
+            </div>
+            <div class="admin-table-wrapper"><table class="admin-table" id="students-table"></table></div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <div id="admin-modals"></div>
+  <script src="../assets/js/admin/data.js"></script><script src="../assets/js/admin/admin-shared.js"></script><script src="../assets/js/admin/admin.js"></script>
+  <script>
+    AdminApp.init('students');
+    AdminApp.renderTable('students-table', AdminData.students, [
+      { key:'photo', label:'', render:v=>`<img src="${v}" alt="" style="width:32px;height:32px;border-radius:50%;object-fit:cover;">` },
+      { key:'nis', label:'NIS' }, { key:'name', label:'Nama' }, { key:'class', label:'Kelas' },
+      { key:'program', label:'Jurusan' }, { key:'gender', label:'JK' },
+      { key:'status', label:'Status', render:v=>`<span class="badge badge-${v==='Aktif'?'success':'warning'}" style="font-size:0.7rem;">${v}</span>` },
+    ], 'modal-student');
+  </script>
+</body>
+</html>

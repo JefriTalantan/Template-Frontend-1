@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PPDB — Admin SMKN 1 Merauke</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/main.css"><link rel="stylesheet" href="../assets/css/components.css"><link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar" id="admin-sidebar"></aside>
+    <div class="sidebar-overlay"></div>
+    <main class="admin-main">
+      <header class="admin-topbar" id="admin-topbar"></header>
+      <div class="admin-content">
+
+        <div class="stat-cards">
+          <div class="admin-stat-card"><div class="stat-info"><h3>Total Pendaftar</h3><div class="stat-value">127</div></div><div class="stat-icon-box" style="background:rgba(37,99,235,0.1);color:#2563EB;">📝</div></div>
+          <div class="admin-stat-card"><div class="stat-info"><h3>Pending</h3><div class="stat-value" style="color:var(--gold);">45</div></div><div class="stat-icon-box" style="background:var(--gold-light);color:var(--gold);">⏳</div></div>
+          <div class="admin-stat-card"><div class="stat-info"><h3>Terverifikasi</h3><div class="stat-value" style="color:var(--accent);">52</div></div><div class="stat-icon-box" style="background:rgba(37,99,235,0.1);color:var(--accent);">✓</div></div>
+          <div class="admin-stat-card"><div class="stat-info"><h3>Diterima</h3><div class="stat-value" style="color:var(--emerald);">30</div></div><div class="stat-icon-box" style="background:rgba(16,185,129,0.1);color:var(--emerald);">🎉</div></div>
+        </div>
+
+        <div class="admin-card">
+          <div class="admin-card-header">
+            <h3>Pendaftar PPDB 2026/2027</h3>
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+              <button class="btn btn-secondary btn-sm" onclick="AdminApp.toast('info','Info','Export PDF (demo)')">Export PDF</button>
+              <button class="btn btn-primary btn-sm" onclick="AdminApp.toast('info','Info','Export Excel (demo)')">Export Excel</button>
+            </div>
+          </div>
+          <div class="admin-card-body">
+            <div class="table-toolbar">
+              <div class="table-search"><span class="search-icon">🔍</span><input type="text" placeholder="Cari pendaftar..."></div>
+              <select class="form-input" style="padding:0.5rem 1rem;font-size:0.8rem;max-width:150px;background:var(--admin-input-bg);color:var(--admin-text);border-color:var(--admin-input-border);"><option>Semua Status</option><option>Pending</option><option>Verified</option><option>Approved</option></select>
+            </div>
+            <div class="admin-table-wrapper"><table class="admin-table" id="ppdb-table"></table></div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+  <div id="admin-modals"></div>
+  <script src="../assets/js/admin/data.js"></script><script src="../assets/js/admin/admin-shared.js"></script><script src="../assets/js/admin/admin.js"></script>
+  <script>
+    AdminApp.init('ppdb');
+    AdminApp.renderTable('ppdb-table', AdminData.ppdb, [
+      { key:'name', label:'Nama' }, { key:'school', label:'Asal Sekolah' },
+      { key:'program', label:'Jurusan Pilihan' }, { key:'date', label:'Tanggal Daftar' },
+      { key:'status', label:'Status', render:v=>{
+        const cls = v==='Approved'?'success':v==='Verified'?'info':'warning';
+        return `<span class="badge badge-${cls}" style="font-size:0.7rem;">${v}</span>`;
+      }},
+    ], 'modal-delete');
+  </script>
+</body>
+</html>

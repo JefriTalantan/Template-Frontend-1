@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berita & Pengumuman — SMK Negeri 1 Merauke</title>
+  <meta name="description" content="Berita dan pengumuman terbaru dari SMK Negeri 1 Merauke.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{primary:'#0A1628','primary-light':'#1A1A2E',accent:'#2563EB',emerald:'#10B981',gold:'#F59E0B'},fontFamily:{display:['Playfair Display','serif'],body:['Plus Jakarta Sans','sans-serif'],mono:['JetBrains Mono','monospace']}}}}</script>
+  <link rel="stylesheet" href="assets/css/main.css"><link rel="stylesheet" href="assets/css/animations.css"><link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+  <div id="navbar-placeholder"></div>
+  <header class="page-header">
+    <div class="container">
+      <nav class="breadcrumb"><a href="index.html">Beranda</a><span class="separator">/</span><span class="current">Berita</span></nav>
+      <h1>Berita & Pengumuman</h1>
+      <p>Informasi terbaru seputar kegiatan dan pengumuman sekolah</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="tabs animate-on-scroll" style="margin-bottom:2.5rem;">
+        <button class="tab-item active" data-tab="berita">Berita Terbaru</button>
+        <button class="tab-item" data-tab="pengumuman">Pengumuman Penting</button>
+      </div>
+
+
+      <div id="tab-berita">
+        <div class="news-grid">
+
+          <div class="news-featured animate-on-scroll">
+            <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600&h=300&fit=crop" alt="Berita Utama" loading="lazy">
+            <div class="news-featured-body">
+              <div class="news-meta"><span class="badge badge-info">Berita</span><span>2 Mei 2026</span><span>Admin</span></div>
+              <h3>SMKN 1 Merauke Raih Juara Umum LKS Tingkat Provinsi Papua Selatan</h3>
+              <p style="color:var(--neutral-500);font-size:0.9rem;line-height:1.7;">Tim siswa SMK Negeri 1 Merauke berhasil meraih juara umum dalam ajang Lomba Kompetensi Siswa tingkat provinsi yang diselenggarakan di Jayapura. Prestasi ini semakin mengukuhkan posisi sekolah sebagai institusi kejuruan unggulan.</p>
+              <a href="#" class="program-link" style="margin-top:1rem;">Baca Selengkapnya →</a>
+            </div>
+          </div>
+
+          <div class="news-list">
+            <div class="news-item animate-on-scroll delay-100">
+              <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=200&h=160&fit=crop" alt="Berita" loading="lazy">
+              <div><div class="news-meta"><span class="badge badge-info">Berita</span><span>28 Apr 2026</span></div><h4>Workshop Kewirausahaan Digital untuk Siswa Kelas XII</h4><p>Sekolah mengadakan workshop intensif pemasaran digital dan e-commerce...</p></div>
+            </div>
+            <div class="news-item animate-on-scroll delay-200">
+              <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=200&h=160&fit=crop" alt="Berita" loading="lazy">
+              <div><div class="news-meta"><span class="badge badge-info">Berita</span><span>25 Apr 2026</span></div><h4>Penandatanganan MoU dengan Bank Papua untuk Program Magang</h4><p>Kerjasama strategis untuk penempatan siswa PKL jurusan perbankan...</p></div>
+            </div>
+            <div class="news-item animate-on-scroll delay-300">
+              <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=200&h=160&fit=crop" alt="Berita" loading="lazy">
+              <div><div class="news-meta"><span class="badge badge-success">Prestasi</span><span>20 Apr 2026</span></div><h4>Siswa TKJ Raih Sertifikasi MTCNA dari MikroTik</h4><p>5 siswa jurusan TKJ berhasil meraih sertifikasi jaringan internasional...</p></div>
+            </div>
+            <div class="news-item animate-on-scroll delay-400">
+              <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=200&h=160&fit=crop" alt="Berita" loading="lazy">
+              <div><div class="news-meta"><span class="badge badge-info">Berita</span><span>15 Apr 2026</span></div><h4>Peringatan Hari Kartini dengan Tema "Perempuan Mandiri"</h4><p>Seluruh civitas akademika memperingati hari Kartini dengan kegiatan inspiratif...</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div id="tab-pengumuman" style="display:none;">
+        <div class="news-list" style="max-width:800px;">
+          <div class="news-item animate-on-scroll">
+            <div style="width:100px;height:80px;background:var(--accent-light);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;font-size:2rem;flex-shrink:0;">📢</div>
+            <div><div class="news-meta"><span class="badge badge-warning">Pengumuman</span><span>1 Mei 2026</span></div><h4>Pendaftaran PPDB 2026/2027 Telah Dibuka!</h4><p>Pendaftaran Penerimaan Peserta Didik Baru tahun ajaran 2026/2027 resmi dibuka. <a href="pendaftaran.html" class="program-link">Daftar sekarang →</a></p></div>
+          </div>
+          <div class="news-item animate-on-scroll delay-100">
+            <div style="width:100px;height:80px;background:var(--gold-light);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;font-size:2rem;flex-shrink:0;">📋</div>
+            <div><div class="news-meta"><span class="badge badge-warning">Pengumuman</span><span>28 Apr 2026</span></div><h4>Jadwal Ujian Akhir Semester Genap 2025/2026</h4><p>UAS akan dilaksanakan pada tanggal 2-13 Juni 2026. Seluruh siswa wajib mempersiapkan diri...</p></div>
+          </div>
+          <div class="news-item animate-on-scroll delay-200">
+            <div style="width:100px;height:80px;background:rgba(16,185,129,0.1);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;font-size:2rem;flex-shrink:0;">🎓</div>
+            <div><div class="news-meta"><span class="badge badge-warning">Pengumuman</span><span>20 Apr 2026</span></div><h4>Pengumuman Kelulusan Kelas XII Tahun 2025/2026</h4><p>Pengumuman kelulusan akan disampaikan pada tanggal 15 Juni 2026 pukul 10.00 WIT...</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/shared.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script>
+
+    document.querySelectorAll('.tab-item').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.tab-item').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        document.getElementById('tab-berita').style.display = tab.dataset.tab === 'berita' ? '' : 'none';
+        document.getElementById('tab-pengumuman').style.display = tab.dataset.tab === 'pengumuman' ? '' : 'none';
+      });
+    });
+  </script>
+</body>
+</html>

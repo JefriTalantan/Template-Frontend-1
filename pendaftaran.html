@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendaftaran PPDB — SMK Negeri 1 Merauke</title>
+  <meta name="description" content="Informasi pendaftaran peserta didik baru SMK Negeri 1 Merauke.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{primary:'#0A1628','primary-light':'#1A1A2E',accent:'#2563EB',emerald:'#10B981',gold:'#F59E0B'},fontFamily:{display:['Playfair Display','serif'],body:['Plus Jakarta Sans','sans-serif'],mono:['JetBrains Mono','monospace']}}}}</script>
+  <link rel="stylesheet" href="assets/css/main.css"><link rel="stylesheet" href="assets/css/animations.css"><link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+  <div id="navbar-placeholder"></div>
+
+  <section class="hero" style="min-height:70vh;">
+    <div class="hero-gradient" style="background:linear-gradient(135deg,rgba(10,22,40,0.97),rgba(37,99,235,0.2));"></div>
+    <div class="hero-decor hero-decor-1"></div>
+    <div class="hero-decor hero-decor-2"></div>
+    <div class="hero-content" style="padding-top:8rem;">
+      <span class="badge badge-gold animate-on-scroll" style="margin-bottom:1.5rem;font-size:0.8rem;padding:0.5rem 1.5rem;">PPDB 2026/2027 DIBUKA</span>
+      <h1 class="hero-title" style="font-size:clamp(1.8rem,4vw,3rem);">
+        <span class="word">Bergabunglah </span><span class="word">dengan </span><span class="word">Ribuan </span>
+        <span class="word">Lulusan </span><span class="word">Sukses </span><span class="word">SMK N 1 </span><span class="word">Merauke</span>
+      </h1>
+      <p class="hero-subtitle">Wujudkan masa depan cerahmu bersama program keahlian terbaik di Papua Selatan</p>
+      <div class="countdown" id="ppdb-countdown">
+        <div class="countdown-item"><div class="count-number" id="ppdb-days">30</div><div class="count-label">Hari</div></div>
+        <div class="countdown-item"><div class="count-number" id="ppdb-hours">12</div><div class="count-label">Jam</div></div>
+        <div class="countdown-item"><div class="count-number" id="ppdb-mins">45</div><div class="count-label">Menit</div></div>
+        <div class="countdown-item"><div class="count-number" id="ppdb-secs">00</div><div class="count-label">Detik</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container" style="max-width:1000px;">
+      <div class="section-header center">
+        <p class="section-label animate-on-scroll">Informasi Pendaftaran</p>
+        <h2 class="section-title animate-on-scroll">Penerimaan Peserta Didik Baru</h2>
+        <p class="section-desc animate-on-scroll delay-100">Tahun Ajaran 2026/2027</p>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;margin-bottom:3rem;">
+        <div class="card card-hover animate-on-scroll delay-100" style="text-align:center;">
+          <div class="card-body">
+            <div style="font-size:2rem;margin-bottom:0.75rem;">📝</div>
+            <h4 style="font-weight:700;color:var(--neutral-800);margin-bottom:0.25rem;">Pendaftaran Online</h4>
+            <p style="font-size:0.85rem;color:var(--neutral-500);">1 Juni — 30 Juni 2026</p>
+          </div>
+        </div>
+        <div class="card card-hover animate-on-scroll delay-200" style="text-align:center;">
+          <div class="card-body">
+            <div style="font-size:2rem;margin-bottom:0.75rem;">📋</div>
+            <h4 style="font-weight:700;color:var(--neutral-800);margin-bottom:0.25rem;">Verifikasi Berkas</h4>
+            <p style="font-size:0.85rem;color:var(--neutral-500);">1 Juli — 7 Juli 2026</p>
+          </div>
+        </div>
+        <div class="card card-hover animate-on-scroll delay-300" style="text-align:center;">
+          <div class="card-body">
+            <div style="font-size:2rem;margin-bottom:0.75rem;">📊</div>
+            <h4 style="font-weight:700;color:var(--neutral-800);margin-bottom:0.25rem;">Seleksi</h4>
+            <p style="font-size:0.85rem;color:var(--neutral-500);">8 Juli — 10 Juli 2026</p>
+          </div>
+        </div>
+        <div class="card card-hover animate-on-scroll delay-400" style="text-align:center;">
+          <div class="card-body">
+            <div style="font-size:2rem;margin-bottom:0.75rem;">🎉</div>
+            <h4 style="font-weight:700;color:var(--neutral-800);margin-bottom:0.25rem;">Pengumuman</h4>
+            <p style="font-size:0.85rem;color:var(--neutral-500);">15 Juli 2026</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Requirements -->
+      <div class="animate-on-scroll" style="background:white;border-radius:var(--radius-lg);padding:2.5rem;box-shadow:var(--shadow-md);border:1px solid var(--neutral-200);margin-bottom:2rem;">
+        <h3 style="font-family:var(--font-display);font-size:1.2rem;color:var(--neutral-900);margin-bottom:1.5rem;">📄 Persyaratan Pendaftaran</h3>
+        <ul style="color:var(--neutral-600);line-height:2.2;list-style:none;">
+          <li>✦ Lulus SMP/MTs atau sederajat</li>
+          <li>✦ Fotokopi ijazah dan SKHUN (legalisir)</li>
+          <li>✦ Fotokopi rapor semester 1–5</li>
+          <li>✦ Fotokopi Kartu Keluarga (KK)</li>
+          <li>✦ Fotokopi Akta Kelahiran</li>
+          <li>✦ Pas foto 3x4 berwarna (4 lembar)</li>
+          <li>✦ Surat keterangan berkelakuan baik</li>
+          <li>✦ Surat keterangan sehat dari dokter</li>
+        </ul>
+      </div>
+
+      <div class="animate-on-scroll delay-100" style="background:white;border-radius:var(--radius-lg);padding:2.5rem;box-shadow:var(--shadow-md);border:1px solid var(--neutral-200);margin-bottom:3rem;">
+        <h3 style="font-family:var(--font-display);font-size:1.2rem;color:var(--neutral-900);margin-bottom:1.5rem;">🎓 Program Keahlian Tersedia</h3>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;">
+          <div style="display:flex;align-items:center;gap:0.75rem;padding:0.75rem;border-radius:var(--radius-sm);background:var(--accent-light);">
+            <span style="font-size:1.2rem;">💰</span>
+            <div><strong style="font-size:0.9rem;color:var(--neutral-800);">Akuntansi dan Keuangan Lembaga</strong><p style="font-size:0.75rem;color:var(--neutral-500);">Kuota: 72 siswa</p></div>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;padding:0.75rem;border-radius:var(--radius-sm);background:rgba(16,185,129,0.1);">
+            <span style="font-size:1.2rem;">📂</span>
+            <div><strong style="font-size:0.9rem;color:var(--neutral-800);">Otomatisasi Tata Kelola Perkantoran</strong><p style="font-size:0.75rem;color:var(--neutral-500);">Kuota: 72 siswa</p></div>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;padding:0.75rem;border-radius:var(--radius-sm);background:var(--gold-light);">
+            <span style="font-size:1.2rem;">🛒</span>
+            <div><strong style="font-size:0.9rem;color:var(--neutral-800);">Bisnis Daring dan Pemasaran</strong><p style="font-size:0.75rem;color:var(--neutral-500);">Kuota: 36 siswa</p></div>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;padding:0.75rem;border-radius:var(--radius-sm);background:rgba(139,92,246,0.1);">
+            <span style="font-size:1.2rem;">🏦</span>
+            <div><strong style="font-size:0.9rem;color:var(--neutral-800);">Perbankan dan Keuangan Mikro</strong><p style="font-size:0.75rem;color:var(--neutral-500);">Kuota: 36 siswa</p></div>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;padding:0.75rem;border-radius:var(--radius-sm);background:rgba(14,165,233,0.1);">
+            <span style="font-size:1.2rem;">💻</span>
+            <div><strong style="font-size:0.9rem;color:var(--neutral-800);">Teknik Komputer dan Jaringan</strong><p style="font-size:0.75rem;color:var(--neutral-500);">Kuota: 72 siswa</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="animate-on-scroll" style="text-align:center;">
+        <a href="#" class="btn btn-primary btn-lg" style="margin-right:1rem;">Daftar Online Sekarang →</a>
+        <a href="#" class="btn btn-secondary btn-lg">Download Brosur</a>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/shared.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script>
+    (function(){
+      const deadline = new Date();
+      deadline.setDate(deadline.getDate() + 30);
+      function update() {
+        const now = new Date();
+        const diff = deadline - now;
+        if (diff <= 0) return;
+        document.getElementById('ppdb-days').textContent = String(Math.floor(diff/86400000)).padStart(2,'0');
+        document.getElementById('ppdb-hours').textContent = String(Math.floor((diff%86400000)/3600000)).padStart(2,'0');
+        document.getElementById('ppdb-mins').textContent = String(Math.floor((diff%3600000)/60000)).padStart(2,'0');
+        document.getElementById('ppdb-secs').textContent = String(Math.floor((diff%60000)/1000)).padStart(2,'0');
+      }
+      update(); setInterval(update, 1000);
+    })();
+  </script>
+</body>
+</html>

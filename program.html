@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Program Keahlian — SMK Negeri 1 Merauke</title>
+  <meta name="description" content="Program keahlian SMK Negeri 1 Merauke: Akuntansi, OTKP, BDP, Perbankan, dan TKJ.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{primary:'#0A1628','primary-light':'#1A1A2E',accent:'#2563EB',emerald:'#10B981',gold:'#F59E0B'},fontFamily:{display:['Playfair Display','serif'],body:['Plus Jakarta Sans','sans-serif'],mono:['JetBrains Mono','monospace']}}}}</script>
+  <link rel="stylesheet" href="assets/css/main.css"><link rel="stylesheet" href="assets/css/animations.css"><link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+  <div id="navbar-placeholder"></div>
+  <header class="page-header">
+    <div class="container">
+      <nav class="breadcrumb"><a href="index.html">Beranda</a><span class="separator">/</span><span class="current">Program Keahlian</span></nav>
+      <h1>Program Keahlian</h1>
+      <p>5 program keahlian siap industri untuk masa depan cerah</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="filter-tabs animate-on-scroll" role="tablist">
+        <button class="filter-tab active" data-filter="all">Semua</button>
+        <button class="filter-tab" data-filter="bisnis">Bisnis & Manajemen</button>
+        <button class="filter-tab" data-filter="teknologi">Teknologi</button>
+        <button class="filter-tab" data-filter="keuangan">Keuangan</button>
+      </div>
+
+      <div class="programs-grid">
+        <div class="program-card animate-on-scroll delay-100" data-category="keuangan">
+          <div class="program-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+          <h3>Akuntansi dan Keuangan Lembaga (AKL)</h3>
+          <p>Mempelajari prinsip akuntansi, perpajakan, pengelolaan keuangan lembaga, dan audit secara profesional sesuai standar industri keuangan nasional.</p>
+          <div class="program-tags"><span class="badge badge-info">Sertifikasi Nasional</span><span class="badge badge-success">Mitra DUDI</span></div>
+          <div style="margin-top:1rem;padding-top:1rem;border-top:1px solid var(--neutral-100);">
+            <p style="font-size:0.8rem;color:var(--neutral-500);"><strong style="color:var(--neutral-700);">Prospek Karir:</strong> Staf Akuntansi, Auditor, Konsultan Pajak, Admin Keuangan</p>
+          </div>
+        </div>
+
+        <div class="program-card animate-on-scroll delay-200" data-category="bisnis">
+          <div class="program-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
+          <h3>Otomatisasi dan Tata Kelola Perkantoran (OTKP)</h3>
+          <p>Menguasai manajemen perkantoran modern, administrasi digital, pengelolaan arsip, dan tata kelola organisasi yang efisien berbasis teknologi.</p>
+          <div class="program-tags"><span class="badge badge-info">Sertifikasi Nasional</span><span class="badge badge-success">Mitra DUDI</span></div>
+          <div style="margin-top:1rem;padding-top:1rem;border-top:1px solid var(--neutral-100);">
+            <p style="font-size:0.8rem;color:var(--neutral-500);"><strong style="color:var(--neutral-700);">Prospek Karir:</strong> Admin Perkantoran, Sekretaris, Humas, Pengelola Arsip Digital</p>
+          </div>
+        </div>
+
+        <div class="program-card animate-on-scroll delay-300" data-category="bisnis">
+          <div class="program-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></div>
+          <h3>Bisnis Daring dan Pemasaran (BDP)</h3>
+          <p>Mempelajari strategi pemasaran digital, e-commerce, pengelolaan bisnis online, dan kewirausahaan yang kompetitif di era digital.</p>
+          <div class="program-tags"><span class="badge badge-info">Sertifikasi Nasional</span><span class="badge badge-warning">Kewirausahaan</span></div>
+          <div style="margin-top:1rem;padding-top:1rem;border-top:1px solid var(--neutral-100);">
+            <p style="font-size:0.8rem;color:var(--neutral-500);"><strong style="color:var(--neutral-700);">Prospek Karir:</strong> Digital Marketer, E-commerce Manager, Content Creator, Wirausaha</p>
+          </div>
+        </div>
+
+        <div class="program-card animate-on-scroll delay-100" data-category="keuangan">
+          <div class="program-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+          <h3>Perbankan dan Keuangan Mikro</h3>
+          <p>Mendalami operasional perbankan, layanan keuangan mikro, literasi keuangan, dan inklusi finansial masyarakat.</p>
+          <div class="program-tags"><span class="badge badge-info">Sertifikasi Nasional</span><span class="badge badge-success">Mitra DUDI</span></div>
+          <div style="margin-top:1rem;padding-top:1rem;border-top:1px solid var(--neutral-100);">
+            <p style="font-size:0.8rem;color:var(--neutral-500);"><strong style="color:var(--neutral-700);">Prospek Karir:</strong> Teller Bank, Customer Service, Analis Kredit, Agen Keuangan</p>
+          </div>
+        </div>
+
+        <div class="program-card animate-on-scroll delay-200" data-category="teknologi">
+          <div class="program-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg></div>
+          <h3>Teknik Komputer dan Jaringan (TKJ)</h3>
+          <p>Menguasai perakitan komputer, instalasi jaringan, keamanan siber, cloud computing, dan administrasi server profesional.</p>
+          <div class="program-tags"><span class="badge badge-info">Sertifikasi Nasional</span><span class="badge badge-success">Mitra DUDI</span></div>
+          <div style="margin-top:1rem;padding-top:1rem;border-top:1px solid var(--neutral-100);">
+            <p style="font-size:0.8rem;color:var(--neutral-500);"><strong style="color:var(--neutral-700);">Prospek Karir:</strong> Network Engineer, IT Support, System Admin, Cybersecurity Analyst</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/shared.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
